@@ -30,3 +30,7 @@ dist-ssr
 audit_*.txt
 lint_output.txt
 .claude/
+
+# Large media files (exceed GitHub 100MB limit)
+public/album.pdf
+public/media/showreel.mp4
