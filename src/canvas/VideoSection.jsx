@@ -254,7 +254,7 @@ function VideoSection(props) {
         videoInitRef.current = true;
 
         const video = document.createElement('video');
-        video.src = '/media/showreel.mp4';
+        video.src = '/media/showreel_web.mp4';
         video.crossOrigin = 'anonymous';
         video.loop = true;
         video.muted = true;

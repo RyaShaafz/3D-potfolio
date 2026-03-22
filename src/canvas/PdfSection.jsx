@@ -446,8 +446,8 @@ function ArchiveGallery(props) {
                 icon="📒"
                 position={[0, 0.3, 0.5]}
                 color="#f5c878"
-                onView={() => window.open('/media/album_design.pdf', '_blank')}
-                onDownload={() => handleDownload('/media/album_design.pdf', 'Suriya_H_Portfolio.pdf')}
+                onView={() => window.open('/media/album_web.pdf', '_blank')}
+                onDownload={() => handleDownload('/media/album_web.pdf', 'Suriya_H_Portfolio.pdf')}
             />
             <OrbitRing position={[0, 0.3, 0.5]} color="#f5c878" speed={0.35} />
 

@@ -34,4 +34,6 @@ lint_output.txt
 # Large media files (exceed GitHub 100MB limit)
 public/album.pdf
 public/media/showreel.mp4
+public/media/showreel_compressed.mp4
 public/media/album_design.pdf
+public/media/album_design_compressed.pdf
